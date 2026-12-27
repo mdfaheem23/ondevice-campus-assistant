@@ -1,0 +1,45 @@
+[project]
+name = "campus-assistant"
+version = "0.1.0"
+description = "Question answering over a university curriculum, running fully on your own laptop"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "httpx>=0.27",
+    "qdrant-client>=1.12",
+    "fastembed>=0.5",
+    "psutil>=6.0",
+    "openpyxl>=3.1",
+]
+
+[project.scripts]
+campus = "campus_rag.__main__:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+# Only needed to re-read the PDF. The parsed chunks are already in data/chunks/.
+ingest = ["docling>=2.0"]
+
+[tool.uv]
+default-groups = ["dev"]
+# Use uv's own Python, so an Intel Python on an Apple Silicon Mac (common with Anaconda) can't break the install.
+python-preference = "only-managed"
+# Only pick package versions that have ready-made wheels for all of these machines.
+required-environments = [
+    "sys_platform == 'darwin' and platform_machine == 'arm64'",
+    "sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "sys_platform == 'win32' and platform_machine == 'AMD64'",
+    "sys_platform == 'linux' and platform_machine == 'x86_64'",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/campus_rag"]

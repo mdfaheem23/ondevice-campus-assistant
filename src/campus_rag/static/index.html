@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- The browser blocks anything on this page that tries to reach another computer. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+  <title>Campus Assistant</title>
+  <link rel="icon" href="/static/icon.svg">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <div class="title">
+      <h1>Campus Assistant</h1>
+      <p id="document"></p>
+    </div>
+    <p class="local"><span id="where">Running on this laptop</span> <span id="model"></span></p>
+    <button type="button" id="clear" class="quiet" hidden>Clear</button>
+  </header>
+
+  <main id="thread" aria-live="polite">
+    <section id="welcome">
+      <h2>Ask the document a question</h2>
+      <p>Answers come only from the document, and each one shows the page it came from.</p>
+      <div id="examples"></div>
+    </section>
+  </main>
+
+  <footer>
+    <form id="form">
+      <input id="question" type="text" aria-label="Your question" placeholder="Ask about a course, credits or exams"
+             maxlength="500" autocomplete="off" required autofocus>
+      <button id="send" aria-label="Send">↑</button>
+      <button id="stop" type="button" aria-label="Stop" title="Stop (Esc)" hidden>■</button>
+    </form>
+    <p>Every question is answered on its own. The model can be wrong, so check the page it shows.</p>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

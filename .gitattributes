@@ -1,0 +1,4 @@
+# Keep the same bytes on every system
+*.json -text
+*.xlsx binary
+*.pdf binary

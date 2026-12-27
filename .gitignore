@@ -1,0 +1,10 @@
+# Made on each machine
+.venv/
+.models/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# Rebuilt automatically: search vectors on the first start, parsed.json by campus_rag.ingest
+data/chunks/*.npy
+data/parsed.json

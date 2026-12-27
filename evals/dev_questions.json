@@ -1,0 +1,351 @@
+[
+  {
+    "id": "D01",
+    "difficulty": "easy",
+    "question": "Which programming language is taught in Programming for Problem Solving?",
+    "gold_answer": "C.",
+    "must_include": [
+      [
+        "C"
+      ]
+    ],
+    "must_not_include": [
+      "C++",
+      "Python",
+      "Java"
+    ],
+    "evidence": [
+      {
+        "page": 57,
+        "quote": "To learn the syntax and semantics of C programming language."
+      }
+    ],
+    "why": "Single fact from a semester II course."
+  },
+  {
+    "id": "D02",
+    "difficulty": "easy",
+    "question": "When should the one-week professional or industry workshop be held?",
+    "gold_answer": "During the winter break after the fifth semester.",
+    "must_include": [
+      [
+        "winter"
+      ],
+      [
+        "fifth",
+        "5th",
+        "semester V",
+        "semester 5"
+      ]
+    ],
+    "must_not_include": [],
+    "evidence": [
+      {
+        "page": 20,
+        "quote": "It is mandatory to conduct a One-week workshop during the winter break after fifth semester"
+      }
+    ],
+    "why": "One rule in the mandatory activities list."
+  },
+  {
+    "id": "D03",
+    "difficulty": "hard",
+    "question": "How many credits would a course with 3 lecture hours and 2 practical hours a week carry?",
+    "gold_answer": "4 credits: 3 for the lectures and 1 for the two practical hours.",
+    "must_include": [
+      [
+        "4",
+        "four"
+      ]
+    ],
+    "must_not_include": [],
+    "evidence": [
+      {
+        "page": 15,
+        "quote": "1 Hr. Lecture (L) per week 1 Credit"
+      },
+      {
+        "page": 15,
+        "quote": "2 Hours Practical (P) per week 1 Credit"
+      }
+    ],
+    "why": "Applies the credit definition with simple arithmetic."
+  },
+  {
+    "id": "D04",
+    "difficulty": "hard",
+    "question": "Which core course covers zero knowledge proofs, and which semester is it in?",
+    "gold_answer": "Data and Internet Security (PC302), in semester VI.",
+    "must_include": [
+      [
+        "Data and Internet Security",
+        "PC302"
+      ],
+      [
+        "semester VI",
+        "semester 6",
+        "sixth semester",
+        "6th semester",
+        "semester six",
+        "VI"
+      ]
+    ],
+    "must_not_include": [],
+    "evidence": [
+      {
+        "page": 113,
+        "quote": "Course Title : Data and Internet Security"
+      },
+      {
+        "page": 113,
+        "quote": "Zero Knowledge Proofs and Protocols"
+      },
+      {
+        "page": 18,
+        "quote": "PC302 Data and Internet Security 3 0 0 VI 3"
+      }
+    ],
+    "why": "Goes from a topic to its course, then to the semester."
+  },
+  {
+    "id": "D05",
+    "difficulty": "not_in_document",
+    "question": "Which semester do lateral entry diploma students join, and which courses are they exempted from?",
+    "gold_answer": "The document does not say. Lateral entry is not mentioned.",
+    "must_include": [],
+    "must_not_include": [],
+    "evidence": [],
+    "why": "Diploma appears once, in the chairman's message, and lateral entry never does."
+  },
+  {
+    "id": "D06",
+    "difficulty": "not_in_document",
+    "question": "What GPU and how much memory should the lab computers have for the Machine Learning course?",
+    "gold_answer": "The document does not say. It lists how GPUs are used in deep learning as a topic but gives no hardware specification.",
+    "must_include": [],
+    "must_not_include": [],
+    "evidence": [],
+    "why": "GPUs appear only as a syllabus topic on page 96, with no lab specification."
+  },
+  {
+    "id": "D07",
+    "difficulty": "easy",
+    "question": "In which semester do students take Operating Systems?",
+    "gold_answer": "Semester VI.",
+    "must_include": [
+      [
+        "VI",
+        "semester 6",
+        "sixth"
+      ]
+    ],
+    "must_not_include": [],
+    "evidence": [
+      {
+        "page": 18,
+        "quote": "PC304"
+      }
+    ],
+    "why": "Reading a table row."
+  },
+  {
+    "id": "D08",
+    "difficulty": "easy",
+    "question": "How much does internal assessment count for in a practical course?",
+    "gold_answer": "60%.",
+    "must_include": [
+      [
+        "60"
+      ]
+    ],
+    "must_not_include": [],
+    "evidence": [
+      {
+        "page": 21,
+        "quote": "The weightage of Internal assessment is 60%"
+      }
+    ],
+    "why": "Two similar rules next to each other."
+  },
+  {
+    "id": "D09",
+    "difficulty": "easy",
+    "question": "How many credits come from open electives altogether?",
+    "gold_answer": "15 credits.",
+    "must_include": [
+      [
+        "15"
+      ]
+    ],
+    "must_not_include": [],
+    "evidence": [
+      {
+        "page": 19,
+        "quote": "Credits: 15"
+      }
+    ],
+    "why": "One number in a table."
+  },
+  {
+    "id": "D10",
+    "difficulty": "easy",
+    "question": "What does the course code EEC stand for?",
+    "gold_answer": "Employment Enhancement Courses (project, summer internship or seminar).",
+    "must_include": [
+      [
+        "Employment Enhancement"
+      ]
+    ],
+    "must_not_include": [],
+    "evidence": [
+      {
+        "page": 16,
+        "quote": "Employment Enhancement Courses"
+      }
+    ],
+    "why": "Looking up a code."
+  },
+  {
+    "id": "D11",
+    "difficulty": "hard",
+    "question": "Which elective teaches n-grams and word vectors?",
+    "gold_answer": "Natural Language Processing.",
+    "must_include": [
+      [
+        "Natural Language Processing"
+      ]
+    ],
+    "must_not_include": [],
+    "evidence": [
+      {
+        "page": 131,
+        "quote": "word vectors"
+      }
+    ],
+    "why": "The passage does not name its course."
+  },
+  {
+    "id": "D12",
+    "difficulty": "hard",
+    "question": "Do Basic Science or Engineering Science courses carry more credits, and by how much?",
+    "gold_answer": "Basic Science, by 1 credit: 23 against 22.",
+    "must_include": [
+      [
+        "Basic Science"
+      ],
+      [
+        "23"
+      ],
+      [
+        "22"
+      ]
+    ],
+    "must_not_include": [],
+    "evidence": [
+      {
+        "page": 15,
+        "quote": "Basic Science Courses"
+      }
+    ],
+    "why": "Comparing two table rows."
+  },
+  {
+    "id": "D13",
+    "difficulty": "hard",
+    "question": "How many lecture, tutorial and practical hours a week does Physics-I have, and how many credits is it?",
+    "gold_answer": "3 lecture, 1 tutorial and 3 practical hours a week, for 5.5 credits.",
+    "must_include": [
+      [
+        "5.5"
+      ],
+      [
+        "3"
+      ],
+      [
+        "1"
+      ]
+    ],
+    "must_not_include": [],
+    "evidence": [
+      {
+        "page": 31,
+        "quote": "5.5 (L: 3, T: 1, P: 3)"
+      }
+    ],
+    "why": "Reading a compact table cell."
+  },
+  {
+    "id": "D14",
+    "difficulty": "hard",
+    "question": "Which course has students write MapReduce and Apache Spark programs in the lab, and which semester is it in?",
+    "gold_answer": "Programming with Large Datasets Lab (PC301), in semester V.",
+    "must_include": [
+      [
+        "Large Datasets Lab",
+        "PC301"
+      ],
+      [
+        "V",
+        "semester 5",
+        "fifth"
+      ]
+    ],
+    "must_not_include": [],
+    "evidence": [
+      {
+        "page": 104,
+        "quote": "Apache Spark"
+      }
+    ],
+    "why": "The passage does not name its course."
+  },
+  {
+    "id": "D15",
+    "difficulty": "easy",
+    "question": "Which NPTEL platform do most courses give an alternative on?",
+    "gold_answer": "SWAYAM.",
+    "must_include": [
+      [
+        "SWAYAM"
+      ]
+    ],
+    "must_not_include": [],
+    "evidence": [
+      {
+        "page": 5,
+        "quote": "SWAYAM"
+      }
+    ],
+    "why": "One word in the introduction."
+  },
+  {
+    "id": "D16",
+    "difficulty": "not_in_document",
+    "question": "How much is the tuition fee for each semester?",
+    "gold_answer": "The document does not say.",
+    "must_include": [],
+    "must_not_include": [],
+    "evidence": [],
+    "why": "Fees are never mentioned."
+  },
+  {
+    "id": "D17",
+    "difficulty": "not_in_document",
+    "question": "Which laptop should a new student buy for this programme?",
+    "gold_answer": "The document does not say.",
+    "must_include": [],
+    "must_not_include": [],
+    "evidence": [],
+    "why": "No equipment for students to buy is named."
+  },
+  {
+    "id": "D18",
+    "difficulty": "not_in_document",
+    "question": "What CGPA do I need to stay in the hostel?",
+    "gold_answer": "The document does not say.",
+    "must_include": [],
+    "must_not_include": [],
+    "evidence": [],
+    "why": "No rule links hostel places to grades."
+  }
+]

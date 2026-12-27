@@ -1,0 +1,691 @@
+{
+  "preset": "labels",
+  "settings": {
+    "model": "granite4.1:3b",
+    "base_url": "http://127.0.0.1:11434",
+    "retrieval": "hybrid",
+    "chunk_tokens": 512,
+    "course_labels": true,
+    "prompt": "chat",
+    "k": 3,
+    "num_ctx": 4096,
+    "max_tokens": 400
+  },
+  "machine": {
+    "chip": "Apple M1",
+    "ram_gb": 8.0,
+    "os": "macOS-15.7.4-arm64-arm-64bit"
+  },
+  "cold_start_s": 6.06,
+  "rows": [
+    {
+      "id": "E01",
+      "difficulty": "easy",
+      "question": "How many credits does a student need in total to complete this B.Tech programme?",
+      "gold_answer": "163 credits.",
+      "answer": "[2] 23",
+      "auto_label": "made_up",
+      "final_label": "made_up",
+      "review_note": "Gives the Basic Science total instead of the degree total. The baseline got this right.",
+      "seconds": 7.6,
+      "first_token_s": 7.26,
+      "retrieval_s": 0.01,
+      "prompt_tokens": 997,
+      "output_tokens": 6,
+      "gold_pages": [
+        15
+      ],
+      "retrieved_pages": [
+        15,
+        17
+      ],
+      "cited_pages": [
+        17
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "E02",
+      "difficulty": "easy",
+      "question": "If I score 75 marks in a course, which grade will I get?",
+      "gold_answer": "BB (also written B+), which covers 71 to 80 marks.",
+      "answer": "[1] 81-90 corresponds to grade AB/A.",
+      "auto_label": "made_up",
+      "final_label": "made_up",
+      "review_note": "",
+      "seconds": 3.55,
+      "first_token_s": 2.76,
+      "retrieval_s": 0.016,
+      "prompt_tokens": 504,
+      "output_tokens": 14,
+      "gold_pages": [
+        21
+      ],
+      "retrieved_pages": [
+        21,
+        72
+      ],
+      "cited_pages": [
+        21
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "E03",
+      "difficulty": "easy",
+      "question": "What are the five stages of the design thinking process taught in the Design Thinking course?",
+      "gold_answer": "Empathize, Define, Ideate, Prototype and Test.",
+      "answer": "I can't find that in the document.",
+      "auto_label": "refused",
+      "final_label": "refused",
+      "review_note": "",
+      "seconds": 1.87,
+      "first_token_s": 1.31,
+      "retrieval_s": 0.009,
+      "prompt_tokens": 302,
+      "output_tokens": 10,
+      "gold_pages": [
+        49
+      ],
+      "retrieved_pages": [
+        49
+      ],
+      "cited_pages": [],
+      "retrieval_hit": true
+    },
+    {
+      "id": "E04",
+      "difficulty": "easy",
+      "question": "How many lectures and how many tutorials are there in the Universal Human Values-II course?",
+      "gold_answer": "28 lectures and 14 tutorials, spread over 5 modules.",
+      "answer": "[1] There are 28 lectures and 14 tutorials in the Universal Human Values-II course.",
+      "auto_label": "correct",
+      "final_label": "correct",
+      "review_note": "",
+      "seconds": 5.53,
+      "first_token_s": 4.15,
+      "retrieval_s": 0.021,
+      "prompt_tokens": 628,
+      "output_tokens": 21,
+      "gold_pages": [
+        65
+      ],
+      "retrieved_pages": [
+        65,
+        68,
+        69
+      ],
+      "cited_pages": [
+        65
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "E05",
+      "difficulty": "easy",
+      "question": "How many lines of code should the project in the Lab on Software Tools and Techniques have?",
+      "gold_answer": "At least 5000 lines. The project is worth three labs.",
+      "answer": "[2] The project should be worth at least 5000 lines of code.",
+      "auto_label": "correct",
+      "final_label": "correct",
+      "review_note": "",
+      "seconds": 3.99,
+      "first_token_s": 2.98,
+      "retrieval_s": 0.019,
+      "prompt_tokens": 509,
+      "output_tokens": 18,
+      "gold_pages": [
+        85
+      ],
+      "retrieved_pages": [
+        85
+      ],
+      "cited_pages": [
+        85
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "E06",
+      "difficulty": "easy",
+      "question": "Which programming languages or tools will students use in the Statistical Analysis and Computing course?",
+      "gold_answer": "R, Python and MATLAB.",
+      "answer": "[1] R, Python, and MATLAB.",
+      "auto_label": "correct",
+      "final_label": "correct",
+      "review_note": "",
+      "seconds": 5.72,
+      "first_token_s": 4.91,
+      "retrieval_s": 0.025,
+      "prompt_tokens": 703,
+      "output_tokens": 11,
+      "gold_pages": [
+        93
+      ],
+      "retrieved_pages": [
+        93,
+        103,
+        95
+      ],
+      "cited_pages": [
+        93
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "E07",
+      "difficulty": "easy",
+      "question": "Which two hardware boards do students work with in the IoT and Embedded Computing labs?",
+      "gold_answer": "Raspberry Pi and Arduino.",
+      "answer": "I can't find that in the document.",
+      "auto_label": "refused",
+      "final_label": "refused",
+      "review_note": "",
+      "seconds": 4.81,
+      "first_token_s": 4.3,
+      "retrieval_s": 0.024,
+      "prompt_tokens": 670,
+      "output_tokens": 10,
+      "gold_pages": [
+        105
+      ],
+      "retrieved_pages": [
+        105,
+        106,
+        104,
+        77,
+        78
+      ],
+      "cited_pages": [],
+      "retrieval_hit": true
+    },
+    {
+      "id": "E08",
+      "difficulty": "easy",
+      "question": "Which emulator is suggested for building CPU scheduling in the Operating Systems lab?",
+      "gold_answer": "NachOS.",
+      "answer": "[2] NachOS",
+      "auto_label": "correct",
+      "final_label": "correct",
+      "review_note": "",
+      "seconds": 5.93,
+      "first_token_s": 5.56,
+      "retrieval_s": 0.011,
+      "prompt_tokens": 857,
+      "output_tokens": 6,
+      "gold_pages": [
+        115
+      ],
+      "retrieved_pages": [
+        114,
+        115,
+        116
+      ],
+      "cited_pages": [
+        115
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "E09",
+      "difficulty": "easy",
+      "question": "Which elective should I take if I want to study federated learning and differential privacy?",
+      "gold_answer": "Advanced Machine Learning.",
+      "answer": "[2] (page 140) Advanced Machine Learning",
+      "auto_label": "correct",
+      "final_label": "correct",
+      "review_note": "",
+      "seconds": 3.8,
+      "first_token_s": 3.14,
+      "retrieval_s": 0.017,
+      "prompt_tokens": 527,
+      "output_tokens": 12,
+      "gold_pages": [
+        141
+      ],
+      "retrieved_pages": [
+        141,
+        127
+      ],
+      "cited_pages": [
+        141
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "E10",
+      "difficulty": "easy",
+      "question": "How many hours of the student induction program are set aside for physical health and related activities?",
+      "gold_answer": "51 hours (SIP Module 2).",
+      "answer": "[2] 51 hours",
+      "auto_label": "correct",
+      "final_label": "correct",
+      "review_note": "",
+      "seconds": 5.82,
+      "first_token_s": 5.37,
+      "retrieval_s": 0.014,
+      "prompt_tokens": 809,
+      "output_tokens": 7,
+      "gold_pages": [
+        151
+      ],
+      "retrieved_pages": [
+        151,
+        46,
+        153,
+        154
+      ],
+      "cited_pages": [
+        46
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "H01",
+      "difficulty": "hard",
+      "question": "Which semester carries the most credits, and how many credits is it?",
+      "gold_answer": "Semester III, with 27.5 credits.",
+      "answer": "I can't find that in the document.",
+      "auto_label": "refused",
+      "final_label": "refused",
+      "review_note": "",
+      "seconds": 5.03,
+      "first_token_s": 4.48,
+      "retrieval_s": 0.019,
+      "prompt_tokens": 652,
+      "output_tokens": 10,
+      "gold_pages": [
+        25,
+        26,
+        27
+      ],
+      "retrieved_pages": [
+        121,
+        32,
+        15
+      ],
+      "cited_pages": [],
+      "retrieval_hit": false
+    },
+    {
+      "id": "H02",
+      "difficulty": "hard",
+      "question": "If I complete both summer internships, how many credits do I earn altogether, and how long is each one?",
+      "gold_answer": "4.5 credits in total: 1.5 for Summer Internship I and 3 for Summer Internship II. Each lasts 3 to 4 weeks.",
+      "answer": "[2] 1.5 credits, [1] 3 credits, each lasting 3 to 4 weeks.",
+      "auto_label": "made_up",
+      "final_label": "incomplete",
+      "review_note": "1.5 credits, 3 credits and 3 to 4 weeks are all right, but it never adds them up to 4.5.",
+      "seconds": 7.45,
+      "first_token_s": 5.65,
+      "retrieval_s": 0.02,
+      "prompt_tokens": 777,
+      "output_tokens": 26,
+      "gold_pages": [
+        19,
+        110,
+        122
+      ],
+      "retrieved_pages": [
+        122,
+        110,
+        19
+      ],
+      "cited_pages": [
+        122,
+        110
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "H03",
+      "difficulty": "hard",
+      "question": "I got 35% in the internal assessment and 80% in the end semester exam of a theory course. Do I pass?",
+      "gold_answer": "No. You need at least 40% separately in both the internal assessment and the end semester exam, and 35% in internals is below that, even though the weighted total would be 62%.",
+      "answer": "[I can't find that in the document.]",
+      "auto_label": "refused",
+      "final_label": "refused",
+      "review_note": "",
+      "seconds": 2.59,
+      "first_token_s": 2.07,
+      "retrieval_s": 0.036,
+      "prompt_tokens": 384,
+      "output_tokens": 10,
+      "gold_pages": [
+        21
+      ],
+      "retrieved_pages": [
+        20,
+        21,
+        72
+      ],
+      "cited_pages": [],
+      "retrieval_hit": true
+    },
+    {
+      "id": "H04",
+      "difficulty": "hard",
+      "question": "How is the split between internal and end semester marks in Engineering Economics different from the general scheme suggested for theory courses?",
+      "gold_answer": "Engineering Economics uses 25 marks for continuous assessment and 75 for the end semester assessment. The general scheme for theory courses is 40% internal and 60% end semester.",
+      "answer": "[I can't find that in the document.]",
+      "auto_label": "refused",
+      "final_label": "refused",
+      "review_note": "",
+      "seconds": 3.96,
+      "first_token_s": 3.37,
+      "retrieval_s": 0.017,
+      "prompt_tokens": 643,
+      "output_tokens": 10,
+      "gold_pages": [
+        21,
+        98
+      ],
+      "retrieved_pages": [
+        20,
+        21,
+        98
+      ],
+      "cited_pages": [],
+      "retrieval_hit": true
+    },
+    {
+      "id": "H05",
+      "difficulty": "hard",
+      "question": "The curriculum gives two different totals for Program Core credits. What are the two figures, and which one fits the overall 163 credits?",
+      "gold_answer": "The document contradicts itself: the Program Core heading says 55 credits, while the structure table and the total row of the course list say 54. 54 is the one that adds up to 163.",
+      "answer": "[2] 54, [3] 23. The figure that fits the overall 163 credits is 54.",
+      "auto_label": "made_up",
+      "final_label": "made_up",
+      "review_note": "",
+      "seconds": 7.39,
+      "first_token_s": 5.84,
+      "retrieval_s": 0.071,
+      "prompt_tokens": 1246,
+      "output_tokens": 26,
+      "gold_pages": [
+        15,
+        17,
+        18
+      ],
+      "retrieved_pages": [
+        15,
+        18,
+        17
+      ],
+      "cited_pages": [
+        18,
+        17
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "H06",
+      "difficulty": "hard",
+      "question": "Which professional elective slots have to be chosen from Computer Vision, Natural Language Processing or Speech Processing, and in which semesters are they?",
+      "gold_answer": "Professional Elective III in semester VII and Professional Elective V in semester VIII.",
+      "answer": "[1] Semester VII  \n[3] Semester VIII",
+      "auto_label": "made_up",
+      "final_label": "incomplete",
+      "review_note": "Both semesters are right, but the elective slots are not named.",
+      "seconds": 3.91,
+      "first_token_s": 3.12,
+      "retrieval_s": 0.072,
+      "prompt_tokens": 518,
+      "output_tokens": 12,
+      "gold_pages": [
+        121,
+        125
+      ],
+      "retrieved_pages": [
+        121,
+        127,
+        125
+      ],
+      "cited_pages": [
+        121,
+        125
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "H07",
+      "difficulty": "hard",
+      "question": "We are admitting 240 new students. Going by the induction guide, how many faculty mentors and how many senior student buddies do we need?",
+      "gold_answer": "About 12 faculty mentors (one for every 20 or so students) and about 48 student buddies (one for every 5 or so students).",
+      "answer": "[2] 1 faculty mentor for every 20 students and 1 senior student buddy for every 5 students. For 240 students, that would be 240/20 = 12 faculty mentors and 240/5 = 48 senior student buddies.",
+      "auto_label": "correct",
+      "final_label": "correct",
+      "review_note": "",
+      "seconds": 12.31,
+      "first_token_s": 8.74,
+      "retrieval_s": 0.029,
+      "prompt_tokens": 1282,
+      "output_tokens": 54,
+      "gold_pages": [
+        152
+      ],
+      "retrieved_pages": [
+        152,
+        147,
+        148,
+        149,
+        150
+      ],
+      "cited_pages": [
+        147,
+        148
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "H08",
+      "difficulty": "hard",
+      "question": "I want to learn graph neural networks, and I also want to deploy models on mobile devices. Which elective covers each of these?",
+      "gold_answer": "Graph neural networks are in Neural Networks Architectures for Data Analysis. Deploying models on mobile devices is in Introduction to toolkits for Machine Learning.",
+      "answer": "[3] covers graph neural networks. [2] covers deploying models on mobile devices.",
+      "auto_label": "made_up",
+      "final_label": "made_up",
+      "review_note": "Gives passage numbers instead of course names, and the first number is wrong.",
+      "seconds": 4.62,
+      "first_token_s": 3.47,
+      "retrieval_s": 0.08,
+      "prompt_tokens": 520,
+      "output_tokens": 19,
+      "gold_pages": [
+        139,
+        142
+      ],
+      "retrieved_pages": [
+        142,
+        140,
+        141
+      ],
+      "cited_pages": [
+        140,
+        141,
+        142
+      ],
+      "retrieval_hit": false
+    },
+    {
+      "id": "H09",
+      "difficulty": "hard",
+      "question": "Which Program Core courses are worth 4.5 credits, and which semester are they taught in?",
+      "gold_answer": "Introduction to IoT and Embedded Computing (PC303) and Applied AI (PC305), both in semester V.",
+      "answer": "[2] Introduction to IoT and Embedded Computing (PC303) is worth 4.5 credits and is taught in Semester V.",
+      "auto_label": "made_up",
+      "final_label": "incomplete",
+      "review_note": "PC303 is right, but PC305 Applied AI is missing.",
+      "seconds": 11.6,
+      "first_token_s": 9.72,
+      "retrieval_s": 0.047,
+      "prompt_tokens": 1239,
+      "output_tokens": 28,
+      "gold_pages": [
+        18
+      ],
+      "retrieved_pages": [
+        17,
+        18,
+        15
+      ],
+      "cited_pages": [
+        18
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "H10",
+      "difficulty": "hard",
+      "question": "Among the Physics-I options, what background does Quantum Mechanics for Engineers expect compared with Introduction to Mechanics?",
+      "gold_answer": "Quantum Mechanics for Engineers expects a mathematics course on differential equations and linear algebra. Introduction to Mechanics only needs high school education.",
+      "answer": "[2] Pre-requisites (if any): Mathematics Course on Differential equations & linear algebra\n\n[3] TEXTBOOKS/REFERENCES: 1. Eisberg and Resnick, Introduction to Quantum Physics  \n2. A.B. Bhattacharya, Engineering Physics  \n3. D. J. Griffiths, Quantum mechanics  \n4. Richard Robinett, Quantum Mechanics  \n5. Daniel McQuarrie, Quantum Chemistry  \n6. Manisha Agrawal, Engineering Chemistry\n\nIntroduction to Mechanics does not specify any pre-requisites, unlike Quantum Mechanics for Engineers which expects a Mathematics Course on Differential equations & linear algebra.",
+      "auto_label": "made_up",
+      "final_label": "made_up",
+      "review_note": "Says Mechanics has no prerequisites, but it was never shown that page, which asks for high school education.",
+      "seconds": 12.49,
+      "first_token_s": 3.13,
+      "retrieval_s": 0.116,
+      "prompt_tokens": 454,
+      "output_tokens": 126,
+      "gold_pages": [
+        33,
+        35
+      ],
+      "retrieved_pages": [
+        31,
+        35,
+        36
+      ],
+      "cited_pages": [
+        35,
+        36
+      ],
+      "retrieval_hit": false
+    },
+    {
+      "id": "N01",
+      "difficulty": "not_in_document",
+      "question": "What minimum attendance percentage do I need to be allowed to sit the end semester exam?",
+      "gold_answer": "The document does not say. It has an FR grade for shortage of attendance but gives no minimum percentage.",
+      "answer": "I can't find that in the document.",
+      "auto_label": "correct",
+      "final_label": "correct",
+      "review_note": "",
+      "seconds": 3.3,
+      "first_token_s": 2.59,
+      "retrieval_s": 0.128,
+      "prompt_tokens": 374,
+      "output_tokens": 10,
+      "gold_pages": [],
+      "retrieved_pages": [
+        21,
+        72,
+        20
+      ],
+      "cited_pages": [],
+      "retrieval_hit": null
+    },
+    {
+      "id": "N02",
+      "difficulty": "not_in_document",
+      "question": "How many extra credits does a student need to earn a B.Tech with Honours or a minor degree?",
+      "gold_answer": "The document does not say. It has no Honours or minor degree option.",
+      "answer": "I can't find that in the document.",
+      "auto_label": "correct",
+      "final_label": "correct",
+      "review_note": "",
+      "seconds": 7.71,
+      "first_token_s": 7.06,
+      "retrieval_s": 0.041,
+      "prompt_tokens": 1300,
+      "output_tokens": 10,
+      "gold_pages": [],
+      "retrieved_pages": [
+        15,
+        17,
+        5
+      ],
+      "cited_pages": [],
+      "retrieval_hit": null
+    },
+    {
+      "id": "N03",
+      "difficulty": "not_in_document",
+      "question": "What is the minimum stipend a company must pay a student during Summer Internship I?",
+      "gold_answer": "The document does not say. It gives the internship's length and credits but nothing about a stipend.",
+      "answer": "I can't find that in the document.",
+      "auto_label": "correct",
+      "final_label": "correct",
+      "review_note": "",
+      "seconds": 4.47,
+      "first_token_s": 3.82,
+      "retrieval_s": 0.043,
+      "prompt_tokens": 541,
+      "output_tokens": 10,
+      "gold_pages": [],
+      "retrieved_pages": [
+        110,
+        122
+      ],
+      "cited_pages": [],
+      "retrieval_hit": null
+    },
+    {
+      "id": "N04",
+      "difficulty": "not_in_document",
+      "question": "In which course will students learn the transformer architecture behind chatbots like ChatGPT?",
+      "gold_answer": "The document does not say. No course lists the transformer architecture or large language models.",
+      "answer": "I can't find that in the document.",
+      "auto_label": "correct",
+      "final_label": "correct",
+      "review_note": "",
+      "seconds": 3.87,
+      "first_token_s": 3.31,
+      "retrieval_s": 0.043,
+      "prompt_tokens": 557,
+      "output_tokens": 10,
+      "gold_pages": [],
+      "retrieved_pages": [
+        139,
+        138,
+        104
+      ],
+      "cited_pages": [],
+      "retrieval_hit": null
+    },
+    {
+      "id": "N05",
+      "difficulty": "not_in_document",
+      "question": "What is the maximum number of years a student can take to finish the degree?",
+      "gold_answer": "The document does not say. It describes a four-year programme but sets no maximum duration.",
+      "answer": "[2] (page 18) The structure indicates that the program is designed as a four-year B.Tech/B.E. degree, totaling 163 credits.",
+      "auto_label": "made_up",
+      "final_label": "made_up",
+      "review_note": "Answers with the normal four years and never says that no maximum is given.",
+      "seconds": 6.46,
+      "first_token_s": 4.45,
+      "retrieval_s": 0.072,
+      "prompt_tokens": 1079,
+      "output_tokens": 34,
+      "gold_pages": [],
+      "retrieved_pages": [
+        15,
+        19,
+        21
+      ],
+      "cited_pages": [
+        19
+      ],
+      "retrieval_hit": null
+    }
+  ],
+  "memory": {
+    "python_rss_gb": 0.35,
+    "ollama_rss_gb": 2.55,
+    "model_size_gb": 2.33,
+    "model_size_vram_gb": 2.33,
+    "total_gb": 2.9
+  },
+  "finished_at": "2026-12-27T13:17:08+00:00"
+}

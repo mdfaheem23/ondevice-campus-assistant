@@ -1,0 +1,415 @@
+[
+  {
+    "id": "V01",
+    "difficulty": "easy",
+    "question": "How many mid semester tests are there, and do all of them count towards my internal marks?",
+    "gold_answer": "There are three, and only the best two count.",
+    "must_include": [
+      [
+        "three",
+        "3"
+      ],
+      [
+        "two",
+        "2"
+      ]
+    ],
+    "must_not_include": [],
+    "evidence": [
+      {
+        "page": 21,
+        "quote": "mid semester tests (two best out of three)"
+      }
+    ],
+    "why": "A short rule in brackets inside a longer note about internal assessment."
+  },
+  {
+    "id": "V02",
+    "difficulty": "easy",
+    "question": "How many experiments do we have to do in the Chemistry-I lab?",
+    "gold_answer": "10 to 12, chosen from a list of 17.",
+    "must_include": [
+      [
+        "10 to 12",
+        "10-12",
+        "10 - 12",
+        "10–12",
+        "between 10 and 12",
+        "ten to twelve",
+        "between ten and twelve"
+      ]
+    ],
+    "must_not_include": [],
+    "evidence": [
+      {
+        "page": 54,
+        "quote": "Choice of 10-12 experiments from the following:"
+      }
+    ],
+    "why": "The number required differs from the 17 experiments listed under it."
+  },
+  {
+    "id": "V03",
+    "difficulty": "easy",
+    "question": "In which course will I learn linear programming and the simplex method?",
+    "gold_answer": "Theory of Computation (PC205).",
+    "must_include": [
+      [
+        "Theory of Computation",
+        "PC205"
+      ]
+    ],
+    "must_not_include": [],
+    "evidence": [
+      {
+        "page": 83,
+        "quote": "Course Title : Theory of Computation"
+      },
+      {
+        "page": 83,
+        "quote": "Formulation and geometrical ideas of linear programming problems, simplex Method"
+      }
+    ],
+    "why": "The topic sits in a semester III course where most people would not expect it, so guessing fails."
+  },
+  {
+    "id": "V04",
+    "difficulty": "easy",
+    "question": "I teach Environmental Science. How much of the syllabus can I leave for students to learn on their own?",
+    "gold_answer": "15 to 20% of the topics, the simpler or descriptive ones, checked through classroom presentations.",
+    "must_include": [
+      [
+        "15 to 20",
+        "15-20",
+        "15 - 20",
+        "15–20",
+        "15% to 20%",
+        "15%-20%",
+        "15%–20%",
+        "between 15 and 20",
+        "between 15% and 20%",
+        "fifteen to twenty"
+      ]
+    ],
+    "must_not_include": [],
+    "evidence": [
+      {
+        "page": 91,
+        "quote": "15-20% of the topics which are relatively simpler of descriptive in nature should be given to the students for self-learning"
+      }
+    ],
+    "why": "Teaching advice for faculty in a semester IV course, not syllabus content."
+  },
+  {
+    "id": "V05",
+    "difficulty": "easy",
+    "question": "How do we present the final project in the Web Technologies for Advanced Data Visualization elective?",
+    "gold_answer": "As both an interactive website and a video presentation.",
+    "must_include": [
+      [
+        "website",
+        "web site",
+        "webpage",
+        "web page"
+      ],
+      [
+        "video"
+      ]
+    ],
+    "must_not_include": [],
+    "evidence": [
+      {
+        "page": 138,
+        "quote": "Course Title : Web Technologies for Advanced Data Visualization"
+      },
+      {
+        "page": 138,
+        "quote": "Students will share the results of their final project as both an interactive website and a video presentation."
+      }
+    ],
+    "why": "One sentence in an Appendix I elective; both formats are needed for a pass."
+  },
+  {
+    "id": "V06",
+    "difficulty": "easy",
+    "question": "How many faculty members should I put on the SIP Cell for the induction programme?",
+    "gold_answer": "5 to 7 faculty members, helped by student volunteers.",
+    "must_include": [
+      [
+        "5 to 7",
+        "5-7",
+        "5 - 7",
+        "5–7",
+        "between 5 and 7",
+        "five to seven",
+        "between five and seven"
+      ]
+    ],
+    "must_not_include": [],
+    "evidence": [
+      {
+        "page": 154,
+        "quote": "5 to 7 faculty members will be the members."
+      }
+    ],
+    "why": "A staffing figure near the end of Appendix II; the UHV Cell and Fostering Unit beside it are staffed differently."
+  },
+  {
+    "id": "V07",
+    "difficulty": "hard",
+    "question": "How many credits do I have to complete in my third year?",
+    "gold_answer": "39 credits: 22 in semester V and 17 in semester VI.",
+    "must_include": [
+      [
+        "39",
+        "thirty-nine",
+        "thirty nine"
+      ]
+    ],
+    "must_not_include": [],
+    "evidence": [
+      {
+        "page": 26,
+        "quote": "TOTAL 25+3^ 16+3^ 0 9 22"
+      },
+      {
+        "page": 27,
+        "quote": "TOTAL 21 15 0 4 17"
+      }
+    ],
+    "why": "Turns a year into two semesters, reads the total row of each table on different pages, then adds them."
+  },
+  {
+    "id": "V08",
+    "difficulty": "hard",
+    "question": "I want to take the IIT Kharagpur NPTEL course in place of Basic Electrical Engineering. What is it called and who teaches it?",
+    "gold_answer": "Fundamentals of Electrical Engineering, taught by Prof. Debapriya Das.",
+    "must_include": [
+      [
+        "Fundamentals of Electrical Engineering",
+        "Fundamentals of Electrical"
+      ],
+      [
+        "Debapriya",
+        "Prof. Das",
+        "Professor Das"
+      ]
+    ],
+    "must_not_include": [],
+    "evidence": [
+      {
+        "page": 42,
+        "quote": "3 FUNDAMENTALS OF ELECTRICAL PROF. DEBAPRIYA IIT KGP ENGINEERING DAS"
+      }
+    ],
+    "why": "Picks one row out of three by its institute, which the table writes as IIT KGP. A textbook on the same page has the same title."
+  },
+  {
+    "id": "V09",
+    "difficulty": "hard",
+    "question": "Data and Internet Security and Computer Networks both cover network security. Which one has lab sessions, and for how many hours a week?",
+    "gold_answer": "Computer Networks, with 2 practical hours a week. Data and Internet Security has lectures only.",
+    "must_include": [
+      [
+        "Computer Networks",
+        "Computer Network",
+        "PC306"
+      ],
+      [
+        "2",
+        "two"
+      ]
+    ],
+    "must_not_include": [
+      "both have lab",
+      "both have labs",
+      "both have practical",
+      "both have 2",
+      "both courses have lab",
+      "both courses have labs",
+      "both courses have practical",
+      "both courses have 2"
+    ],
+    "evidence": [
+      {
+        "page": 113,
+        "quote": "Course Title : Data and Internet Security"
+      },
+      {
+        "page": 113,
+        "quote": "Number of Credits : 3 (L: 3, T: 0, P: 0)"
+      },
+      {
+        "page": 116,
+        "quote": "Course Title : Computer Networks"
+      },
+      {
+        "page": 116,
+        "quote": "Number of Credits : 4 (L: 3, T: 0, P: 2)"
+      }
+    ],
+    "why": "Compares the L-T-P hours of two semester VI courses described on different pages."
+  },
+  {
+    "id": "V10",
+    "difficulty": "hard",
+    "question": "I want to learn how recommendation systems work. Which electives cover them?",
+    "gold_answer": "Information Retrieval and Mining of Massive Datasets (also called Techniques of Data Mining).",
+    "must_include": [
+      [
+        "Information Retrieval"
+      ],
+      [
+        "Mining of Massive Datasets",
+        "Massive Datasets",
+        "Techniques of Data Mining",
+        "Data Mining"
+      ]
+    ],
+    "must_not_include": [
+      "Natural Language Processing",
+      "Speech Processing",
+      "Advanced Machine Learning",
+      "Healthcare"
+    ],
+    "evidence": [
+      {
+        "page": 134,
+        "quote": "Course Title : Information Retrieval"
+      },
+      {
+        "page": 134,
+        "quote": "Advanced Topics (Text Summarization, Question answering, Recommender Systems)"
+      },
+      {
+        "page": 135,
+        "quote": "Course Title : Mining of massive Datasets (or, Techniques of Data Mining)"
+      },
+      {
+        "page": 136,
+        "quote": "Learn how to design recommendation systems"
+      }
+    ],
+    "why": "The topic appears in two electives under slightly different names, so finding only one gives half an answer."
+  },
+  {
+    "id": "V11",
+    "difficulty": "hard",
+    "question": "How many credits is Project II worth in the semester VIII table, and does the Project II course page say the same?",
+    "gold_answer": "The semester VIII table says 7 credits, but the Project II course page says 7.5, so they do not match.",
+    "must_include": [
+      [
+        "7"
+      ],
+      [
+        "7.5"
+      ]
+    ],
+    "must_not_include": [
+      "7.5 in the table",
+      "7.5 in the semester",
+      "7.5 credits in the table",
+      "7.5 credits in the semester"
+    ],
+    "evidence": [
+      {
+        "page": 27,
+        "quote": "EEC402 Project – II - - - - 7"
+      },
+      {
+        "page": 125,
+        "quote": "Course Title : Project II Number of Credits : 7.5"
+      }
+    ],
+    "why": "The source contradicts itself on two pages, so reading only one of them gives a wrong yes."
+  },
+  {
+    "id": "V12",
+    "difficulty": "hard",
+    "question": "We are drawing up the induction timetable. Which SIP modules are given only 6 hours each?",
+    "gold_answer": "Four modules: Familiarization of Department/Branch and Innovation, Lectures by Eminent People, Proficiency Modules, and Extra Curricular Activities.",
+    "must_include": [
+      [
+        "Familiarization",
+        "Familiarisation",
+        "Module 3",
+        "3, 5, 6 and 9",
+        "3, 5, 6, and 9"
+      ],
+      [
+        "Eminent",
+        "Module 5",
+        "3, 5, 6 and 9",
+        "3, 5, 6, and 9"
+      ],
+      [
+        "Proficiency",
+        "Module 6",
+        "3, 5, 6 and 9",
+        "3, 5, 6, and 9"
+      ],
+      [
+        "Extra Curricular",
+        "Extra-Curricular",
+        "Extracurricular",
+        "Module 9",
+        "3, 5, 6 and 9",
+        "3, 5, 6, and 9"
+      ]
+    ],
+    "must_not_include": [
+      "Local Area",
+      "Creative Practices",
+      "Literary"
+    ],
+    "evidence": [
+      {
+        "page": 151,
+        "quote": "SIP Module 3: Familiarization of Department/ Branch and Innovation 06 hours"
+      },
+      {
+        "page": 151,
+        "quote": "SIP Module 5: Lectures by Eminent People 06 hours"
+      },
+      {
+        "page": 151,
+        "quote": "SIP Module 6: Proficiency Modules 06 hours"
+      },
+      {
+        "page": 151,
+        "quote": "SIP Module 9: Extra Curricular Activities 06 hours"
+      }
+    ],
+    "why": "Scans nine module headings for every one that matches, not just the first."
+  },
+  {
+    "id": "V13",
+    "difficulty": "not_in_document",
+    "question": "How many grade points is an AB grade worth?",
+    "gold_answer": "The document does not say. It maps marks to letter grades but gives no grade points.",
+    "must_include": [],
+    "must_not_include": [],
+    "evidence": [],
+    "why": "Page 21 has the marks-to-grade table but grade points appear nowhere, so an answer such as 9 would be made up."
+  },
+  {
+    "id": "V14",
+    "difficulty": "not_in_document",
+    "question": "How many students can be in one Project II team?",
+    "gold_answer": "The document does not say. It describes the work expected in Project II but sets no team size.",
+    "must_include": [],
+    "must_not_include": [],
+    "evidence": [],
+    "why": "Page 125 describes the project, but no page says whether it is done alone or in a team, or gives a size."
+  },
+  {
+    "id": "V15",
+    "difficulty": "not_in_document",
+    "question": "What is the maximum number of credits our students can earn through SWAYAM or NPTEL courses?",
+    "gold_answer": "The document does not say. It lists NPTEL/SWAYAM alternatives for many courses but sets no limit on credits.",
+    "must_include": [],
+    "must_not_include": [],
+    "evidence": [],
+    "why": "SWAYAM alternatives are offered from page 5 onwards, but no credit limit is given, so a figure such as 40% would be made up."
+  }
+]

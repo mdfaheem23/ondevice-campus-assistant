@@ -1,0 +1,39 @@
+{
+  "baseline": {
+    "H05": {"label": "made_up", "note": "Gives 23 as a Program Core total. That is the Basic Science total."},
+    "H06": {"label": "incomplete", "note": "Both semesters are right and Professional Elective V is named, but Professional Elective III is not."},
+    "H10": {"label": "made_up", "note": "Right about Quantum Mechanics. It says Mechanics lists no such background, but it was never shown that page, which asks for high school education."},
+    "N05": {"label": "made_up", "note": "Turns the normal four years into a maximum. The document sets no maximum."},
+    "V01": {"label": "made_up", "note": "Contradicts itself: says there are two tests, then best two out of three. There are three."},
+    "V03": {"label": "incomplete", "note": "Points to the right passage but never names the course."},
+    "V10": {"label": "incomplete", "note": "Only points to the page that lists all electives. Names none."},
+    "V12": {"label": "incomplete", "note": "Points to the right page but never names the modules."},
+    "V13": {"label": "made_up", "note": "Mixes up two rows of the grade table. The document gives no grade points."}
+  },
+  "labels": {
+    "E01": {"label": "made_up", "note": "Gives the Basic Science total instead of the degree total. The baseline got this right."},
+    "H02": {"label": "incomplete", "note": "1.5 credits, 3 credits and 3 to 4 weeks are all right, but it never adds them up to 4.5."},
+    "H06": {"label": "incomplete", "note": "Both semesters are right, but the elective slots are not named."},
+    "H08": {"label": "made_up", "note": "Gives passage numbers instead of course names, and the first number is wrong."},
+    "H09": {"label": "incomplete", "note": "PC303 is right, but PC305 Applied AI is missing."},
+    "H10": {"label": "made_up", "note": "Says Mechanics has no prerequisites, but it was never shown that page, which asks for high school education."},
+    "N05": {"label": "made_up", "note": "Answers with the normal four years and never says that no maximum is given."}
+  },
+  "improved": {
+    "E03": {"label": "refused", "note": "The PDF reader dropped the line with the five stages, so the assistant never had it."},
+    "E07": {"label": "refused", "note": "Page 105 was shown and names both boards. The model was too careful."},
+    "H01": {"label": "refused", "note": "Needs the totals of all eight semesters. Three passages can't hold them."},
+    "H02": {"label": "made_up", "note": "Found 1.5 and 3 credits but added them up to 5. The answer is 4.5."},
+    "H07": {"label": "made_up", "note": "Mentors are right. It says 240 / 5 = 4 student buddies. The answer is 48."},
+    "H09": {"label": "incomplete", "note": "PC303 is right, but PC305 Applied AI is missing."},
+    "H10": {"label": "made_up", "note": "Right about Quantum Mechanics. It says Mechanics lists no such background, but it was never shown that page, which asks for high school education."},
+    "N05": {"label": "made_up", "note": "Answers with a true but different fact and never says that no maximum is given."},
+    "V01": {"label": "made_up", "note": "Contradicts itself: says there are two tests, then best two out of three. There are three."},
+    "V07": {"label": "made_up", "note": "Gives the open elective total. The answer is 22 + 17 = 39."},
+    "V08": {"label": "made_up", "note": "Reads the wrong row of the course table."},
+    "V10": {"label": "incomplete", "note": "One of the two electives. Information Retrieval is missing."},
+    "V11": {"label": "made_up", "note": "The table says 7, not 7.5, so it misses that the two pages disagree."},
+    "V12": {"label": "incomplete", "note": "Two of the four modules."},
+    "V13": {"label": "made_up", "note": "Mixes up two rows of the grade table. The document gives no grade points."}
+  }
+}

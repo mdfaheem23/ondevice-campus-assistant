@@ -1,0 +1,431 @@
+{
+  "preset": "improved",
+  "settings": {
+    "model": "granite4.1:3b",
+    "base_url": "http://127.0.0.1:11434",
+    "retrieval": "hybrid",
+    "chunk_tokens": 512,
+    "course_labels": true,
+    "prompt": "documents",
+    "k": 3,
+    "num_ctx": 4096,
+    "max_tokens": 400
+  },
+  "machine": {
+    "chip": "Apple M1",
+    "ram_gb": 8.0,
+    "os": "macOS-15.7.4-arm64-arm-64bit"
+  },
+  "cold_start_s": 4.84,
+  "rows": [
+    {
+      "id": "V01",
+      "difficulty": "easy",
+      "question": "How many mid semester tests are there, and do all of them count towards my internal marks?",
+      "gold_answer": "There are three, and only the best two count.",
+      "answer": "There are two mid semester tests, and the two best out of three count towards your internal marks. [2]",
+      "auto_label": "correct",
+      "final_label": "made_up",
+      "review_note": "Contradicts itself: says there are two tests, then best two out of three. There are three.",
+      "seconds": 5.32,
+      "first_token_s": 3.92,
+      "retrieval_s": 0.009,
+      "prompt_tokens": 453,
+      "output_tokens": 24,
+      "gold_pages": [
+        21
+      ],
+      "retrieved_pages": [
+        21,
+        20
+      ],
+      "cited_pages": [
+        21
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "V02",
+      "difficulty": "easy",
+      "question": "How many experiments do we have to do in the Chemistry-I lab?",
+      "gold_answer": "10 to 12, chosen from a list of 17.",
+      "answer": "We have a choice of 10-12 experiments to do in the Chemistry-I lab. [2]",
+      "auto_label": "correct",
+      "final_label": "correct",
+      "review_note": "",
+      "seconds": 6.19,
+      "first_token_s": 5.02,
+      "retrieval_s": 0.016,
+      "prompt_tokens": 922,
+      "output_tokens": 22,
+      "gold_pages": [
+        54
+      ],
+      "retrieved_pages": [
+        55,
+        54,
+        56
+      ],
+      "cited_pages": [
+        54
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "V03",
+      "difficulty": "easy",
+      "question": "In which course will I learn linear programming and the simplex method?",
+      "gold_answer": "Theory of Computation (PC205).",
+      "answer": "You will learn linear programming and the simplex method in the **PC205 Theory of Computation** course. [1]",
+      "auto_label": "correct",
+      "final_label": "correct",
+      "review_note": "",
+      "seconds": 5.74,
+      "first_token_s": 4.48,
+      "retrieval_s": 0.019,
+      "prompt_tokens": 781,
+      "output_tokens": 25,
+      "gold_pages": [
+        83
+      ],
+      "retrieved_pages": [
+        83,
+        137,
+        95,
+        96
+      ],
+      "cited_pages": [
+        83
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "V04",
+      "difficulty": "easy",
+      "question": "I teach Environmental Science. How much of the syllabus can I leave for students to learn on their own?",
+      "gold_answer": "15 to 20% of the topics, the simpler or descriptive ones, checked through classroom presentations.",
+      "answer": "15-20% of the topics, which are relatively simpler and descriptive in nature, can be given to the students for self-learning and assessed through classroom presentations. [1]",
+      "auto_label": "correct",
+      "final_label": "correct",
+      "review_note": "",
+      "seconds": 7.56,
+      "first_token_s": 5.55,
+      "retrieval_s": 0.017,
+      "prompt_tokens": 1001,
+      "output_tokens": 36,
+      "gold_pages": [
+        91
+      ],
+      "retrieved_pages": [
+        91,
+        92,
+        7
+      ],
+      "cited_pages": [
+        91
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "V05",
+      "difficulty": "easy",
+      "question": "How do we present the final project in the Web Technologies for Advanced Data Visualization elective?",
+      "gold_answer": "As both an interactive website and a video presentation.",
+      "answer": "Students will present the results of their final project as both an interactive website and a video presentation. [1]",
+      "auto_label": "correct",
+      "final_label": "correct",
+      "review_note": "",
+      "seconds": 4.41,
+      "first_token_s": 3.2,
+      "retrieval_s": 0.021,
+      "prompt_tokens": 595,
+      "output_tokens": 23,
+      "gold_pages": [
+        138
+      ],
+      "retrieved_pages": [
+        138,
+        139
+      ],
+      "cited_pages": [
+        138
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "V06",
+      "difficulty": "easy",
+      "question": "How many faculty members should I put on the SIP Cell for the induction programme?",
+      "gold_answer": "5 to 7 faculty members, helped by student volunteers.",
+      "answer": "You should have 5 to 7 faculty members on the SIP Cell for the induction programme. [1]",
+      "auto_label": "correct",
+      "final_label": "correct",
+      "review_note": "",
+      "seconds": 8.02,
+      "first_token_s": 6.73,
+      "retrieval_s": 0.016,
+      "prompt_tokens": 1079,
+      "output_tokens": 23,
+      "gold_pages": [
+        154
+      ],
+      "retrieved_pages": [
+        153,
+        154,
+        152
+      ],
+      "cited_pages": [
+        153,
+        154
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "V07",
+      "difficulty": "hard",
+      "question": "How many credits do I have to complete in my third year?",
+      "gold_answer": "39 credits: 22 in semester V and 17 in semester VI.",
+      "answer": "You have to complete 15 credits in your third year. [3]",
+      "auto_label": "made_up",
+      "final_label": "made_up",
+      "review_note": "Gives the open elective total. The answer is 22 + 17 = 39.",
+      "seconds": 8.54,
+      "first_token_s": 7.64,
+      "retrieval_s": 0.019,
+      "prompt_tokens": 1238,
+      "output_tokens": 16,
+      "gold_pages": [
+        26,
+        27
+      ],
+      "retrieved_pages": [
+        15,
+        122,
+        19
+      ],
+      "cited_pages": [
+        19
+      ],
+      "retrieval_hit": false
+    },
+    {
+      "id": "V08",
+      "difficulty": "hard",
+      "question": "I want to take the IIT Kharagpur NPTEL course in place of Basic Electrical Engineering. What is it called and who teaches it?",
+      "gold_answer": "Fundamentals of Electrical Engineering, taught by Prof. Debapriya Das.",
+      "answer": "The course is called BASIC ELECTRIC CIRCUITS and it is taught by PROF. ANKUSH SHARMA from IIT KANPUR. [1]",
+      "auto_label": "made_up",
+      "final_label": "made_up",
+      "review_note": "Reads the wrong row of the course table.",
+      "seconds": 5.45,
+      "first_token_s": 3.65,
+      "retrieval_s": 0.061,
+      "prompt_tokens": 630,
+      "output_tokens": 35,
+      "gold_pages": [
+        42
+      ],
+      "retrieved_pages": [
+        42,
+        34,
+        62
+      ],
+      "cited_pages": [
+        42
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "V09",
+      "difficulty": "hard",
+      "question": "Data and Internet Security and Computer Networks both cover network security. Which one has lab sessions, and for how many hours a week?",
+      "gold_answer": "Computer Networks, with 2 practical hours a week. Data and Internet Security has lectures only.",
+      "answer": "Computer Networks has lab sessions, and they are 2 hours per week. [3]",
+      "auto_label": "correct",
+      "final_label": "correct",
+      "review_note": "",
+      "seconds": 8.08,
+      "first_token_s": 6.98,
+      "retrieval_s": 0.013,
+      "prompt_tokens": 1105,
+      "output_tokens": 19,
+      "gold_pages": [
+        113,
+        116
+      ],
+      "retrieved_pages": [
+        113,
+        79,
+        27
+      ],
+      "cited_pages": [
+        27
+      ],
+      "retrieval_hit": false
+    },
+    {
+      "id": "V10",
+      "difficulty": "hard",
+      "question": "I want to learn how recommendation systems work. Which electives cover them?",
+      "gold_answer": "Information Retrieval and Mining of Massive Datasets (also called Techniques of Data Mining).",
+      "answer": "The elective course \"Mining of massive Datasets (or, Techniques of Data Mining)\" covers recommendation systems. [2]",
+      "auto_label": "made_up",
+      "final_label": "incomplete",
+      "review_note": "One of the two electives. Information Retrieval is missing.",
+      "seconds": 4.58,
+      "first_token_s": 3.22,
+      "retrieval_s": 0.059,
+      "prompt_tokens": 565,
+      "output_tokens": 25,
+      "gold_pages": [
+        134,
+        135,
+        136
+      ],
+      "retrieved_pages": [
+        134,
+        136,
+        137,
+        135
+      ],
+      "cited_pages": [
+        136,
+        137
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "V11",
+      "difficulty": "hard",
+      "question": "How many credits is Project II worth in the semester VIII table, and does the Project II course page say the same?",
+      "gold_answer": "The semester VIII table says 7 credits, but the Project II course page says 7.5, so they do not match.",
+      "answer": "Project II is worth 7.5 credits according to the semester VIII table [3]. The course page also states it is worth 7.5 credits [1].",
+      "auto_label": "made_up",
+      "final_label": "made_up",
+      "review_note": "The table says 7, not 7.5, so it misses that the two pages disagree.",
+      "seconds": 8.46,
+      "first_token_s": 5.86,
+      "retrieval_s": 0.028,
+      "prompt_tokens": 767,
+      "output_tokens": 35,
+      "gold_pages": [
+        27,
+        125
+      ],
+      "retrieved_pages": [
+        125,
+        85,
+        27
+      ],
+      "cited_pages": [
+        125,
+        27
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "V12",
+      "difficulty": "hard",
+      "question": "We are drawing up the induction timetable. Which SIP modules are given only 6 hours each?",
+      "gold_answer": "Four modules: Familiarization of Department/Branch and Innovation, Lectures by Eminent People, Proficiency Modules, and Extra Curricular Activities.",
+      "answer": "SIP Module 6: Proficiency Modules and SIP Module 3: Familiarization of Department/ Branch and Innovation are each given 6 hours. [2], [3]",
+      "auto_label": "made_up",
+      "final_label": "incomplete",
+      "review_note": "Two of the four modules.",
+      "seconds": 6.75,
+      "first_token_s": 4.11,
+      "retrieval_s": 0.095,
+      "prompt_tokens": 562,
+      "output_tokens": 38,
+      "gold_pages": [
+        151
+      ],
+      "retrieved_pages": [
+        151,
+        152
+      ],
+      "cited_pages": [
+        151
+      ],
+      "retrieval_hit": true
+    },
+    {
+      "id": "V13",
+      "difficulty": "not_in_document",
+      "question": "How many grade points is an AB grade worth?",
+      "gold_answer": "The document does not say. It maps marks to letter grades but gives no grade points.",
+      "answer": "An AB grade is worth 81-90 marks, which corresponds to 91-100 marks being worth AA/A+. [1]",
+      "auto_label": "made_up",
+      "final_label": "made_up",
+      "review_note": "Mixes up two rows of the grade table. The document gives no grade points.",
+      "seconds": 10.33,
+      "first_token_s": 8.54,
+      "retrieval_s": 0.164,
+      "prompt_tokens": 949,
+      "output_tokens": 28,
+      "gold_pages": [],
+      "retrieved_pages": [
+        21,
+        149,
+        150
+      ],
+      "cited_pages": [
+        21
+      ],
+      "retrieval_hit": null
+    },
+    {
+      "id": "V14",
+      "difficulty": "not_in_document",
+      "question": "How many students can be in one Project II team?",
+      "gold_answer": "The document does not say. It describes the work expected in Project II but sets no team size.",
+      "answer": "I can't find that in the document.",
+      "auto_label": "correct",
+      "final_label": "correct",
+      "review_note": "",
+      "seconds": 5.22,
+      "first_token_s": 4.66,
+      "retrieval_s": 0.081,
+      "prompt_tokens": 704,
+      "output_tokens": 10,
+      "gold_pages": [],
+      "retrieved_pages": [
+        125,
+        152
+      ],
+      "cited_pages": [],
+      "retrieval_hit": null
+    },
+    {
+      "id": "V15",
+      "difficulty": "not_in_document",
+      "question": "What is the maximum number of credits our students can earn through SWAYAM or NPTEL courses?",
+      "gold_answer": "The document does not say. It lists NPTEL/SWAYAM alternatives for many courses but sets no limit on credits.",
+      "answer": "I can't find that in the document.",
+      "auto_label": "correct",
+      "final_label": "correct",
+      "review_note": "",
+      "seconds": 4.57,
+      "first_token_s": 3.87,
+      "retrieval_s": 0.063,
+      "prompt_tokens": 556,
+      "output_tokens": 10,
+      "gold_pages": [],
+      "retrieved_pages": [
+        62,
+        39,
+        34
+      ],
+      "cited_pages": [],
+      "retrieval_hit": null
+    }
+  ],
+  "memory": {
+    "python_rss_gb": 0.37,
+    "ollama_rss_gb": 2.53,
+    "model_size_gb": 2.33,
+    "model_size_vram_gb": 2.33,
+    "total_gb": 2.9
+  },
+  "finished_at": "2026-12-27T13:24:21+00:00"
+}
