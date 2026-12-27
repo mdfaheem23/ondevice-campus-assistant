@@ -10,7 +10,7 @@ It answers questions about the [AICTE Model Curriculum for B.Tech AI and Data Sc
 
 ## Run it
 
-You need about 4 GB of free disk space and a laptop with 8 GB of memory. Most of the setup is one 2.1 GB model download; everything else took 83 seconds on a clean copy. At 50 Mbps or faster, that is under 10 minutes in all.
+You need about 4 GB of free disk space and a laptop with 8 GB of memory. Most of the setup is one 2.1 GB model download; everything else took about 2 minutes on a clean copy. At 50 Mbps or faster, that is under 10 minutes in all.
 
 1. Install [Ollama](https://ollama.com/download), which runs the model, and open it.
 2. Install [uv](https://docs.astral.sh/uv/getting-started/installation/), which installs the right Python and packages for you.
@@ -112,7 +112,7 @@ The gain showed up again, but only on easy questions: three more right, and none
 
 ### How answers are scored
 
-Each question lists the facts a right answer must contain, and a small script looks for them ([evals/scoring.py](evals/scoring.py)). It is strict, so every answer was then read, and corrected labels are recorded with a reason in [evals/reviews.json](evals/reviews.json). The sheet shows both labels. No AI model grades the answers, so you can repeat the scoring offline.
+Each question lists the facts a right answer must contain, and a small script looks for them ([evals/scoring.py](evals/scoring.py)). It is strict, so every answer was then read, and corrected labels are recorded with a reason in [evals/reviews.json](evals/reviews.json). The sheet shows both labels. The script uses no AI model, so you can repeat the automatic scoring offline. An AI assistant helped with the second reading.
 
 | Label | Meaning |
 |---|---|
